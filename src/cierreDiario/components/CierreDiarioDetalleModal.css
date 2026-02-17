@@ -1,0 +1,116 @@
+.cierre-resumen {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.resumen-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.resumen-item label {
+    display: block;
+    font-size: 13px;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.resumen-item strong {
+    display: block;
+    font-size: 16px;
+    color: #212529;
+}
+
+.resumen-totales {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding-top: 15px;
+    border-top: 2px solid #dee2e6;
+}
+
+.total-item {
+    padding: 15px;
+    background: white;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.total-item label {
+    display: block;
+    font-size: 13px;
+    color: #6c757d;
+    margin-bottom: 8px;
+}
+
+.total-item span {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.total-item.positivo span {
+    color: #28a745;
+}
+
+.total-item.negativo span {
+    color: #dc3545;
+}
+
+.total-item.ganancia {
+    background: #f1f3f5;
+}
+
+.total-item.ganancia span {
+    font-size: 24px;
+}
+
+.modal-body h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #212529;
+    margin: 20px 0 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.moneda-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+    background: #e9ecef;
+    color: #495057;
+}
+
+.referencia-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.referencia-info strong {
+    font-size: 14px;
+    color: #212529;
+}
+
+.referencia-id {
+    font-size: 12px;
+    color: #6c757d;
+    font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.observaciones-text {
+    font-size: 13px;
+    color: #495057;
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

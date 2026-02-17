@@ -1,0 +1,390 @@
+/* src/consignacion/components/ConsignacionPage.css */
+.consignacion-page {
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.page-header-with-back {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.btn-back {
+    padding: 10px 20px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+}
+
+.btn-back:hover {
+    background: #5a6268;
+}
+
+/* Información de la Venta */
+.venta-info-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.venta-info-card h3 {
+    margin: 0 0 20px 0;
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+.venta-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-item label {
+    font-weight: 600;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.info-item span {
+    font-size: 1.1rem;
+    color: #212529;
+}
+
+.monto-total {
+    font-weight: 700;
+    color: #667eea;
+    font-size: 1.3rem;
+}
+
+.monto-pagado {
+    font-weight: 700;
+    color: #28a745;
+    font-size: 1.3rem;
+}
+
+/* Resumen de Consignación */
+.consignacion-resumen {
+    background: white;
+    /* 👈 CAMBIADO: fondo blanco en lugar del gradiente */
+    border: 3px solid #667eea;
+    /* 👈 NUEVO: borde morado */
+    padding: 25px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.resumen-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resumen-item label {
+    color: #495057;
+    /* 👈 CAMBIADO: texto oscuro */
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.resumen-item .monto {
+    color: #212529;
+    /* 👈 CAMBIADO: texto negro */
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.resumen-item.pendiente .monto {
+    color: #ffc107;
+    /* 👈 CAMBIADO: amarillo/naranja para pendiente */
+}
+
+.badge-estado {
+    padding: 8px 16px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-estado.abierta {
+    background: #fff3cd;
+    color: #856404;
+    border: 2px solid #ffc107;
+}
+
+.badge-estado.cerrada {
+    background: #d4edda;
+    color: #155724;
+    border: 2px solid #28a745;
+}
+
+/* Section Header */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-header h3 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+.btn-primary {
+    padding: 12px 24px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background: #0069d9;
+}
+
+/* Movimientos List */
+.movimientos-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.movimiento-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #667eea;
+}
+
+.movimiento-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.movimiento-header h4 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.2rem;
+}
+
+.movimiento-fecha {
+    color: #6c757d;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.movimiento-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.info-row {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-row label {
+    font-weight: 600;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.info-row span {
+    font-size: 1rem;
+    color: #212529;
+}
+
+.monto-destacado {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #28a745;
+}
+
+/* Pagos Desglose */
+.pagos-desglose {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.pagos-desglose h5 {
+    margin: 0 0 15px 0;
+    color: #495057;
+    font-size: 1rem;
+}
+
+.pagos-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.pagos-table th {
+    background: #667eea;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.pagos-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.pagos-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.monto-usd {
+    font-weight: 700;
+    color: #28a745;
+    font-size: 1.05rem;
+}
+
+.moneda-badge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: #e7f1ff;
+    color: #004085;
+    display: inline-block;
+}
+
+.badge-tipo-pago {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-tipo-pago.transferencia {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.badge-tipo-pago.efectivo {
+    background: #d4edda;
+    color: #155724;
+}
+
+/* Movimiento Footer */
+.movimiento-footer {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px solid #e9ecef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.movimiento-footer label {
+    font-weight: 600;
+    color: #495057;
+}
+
+.monto-restante {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ffc107;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.empty-state p {
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* Loading & Error States */
+.loading-state,
+.error-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.loading-state p {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+.error-text {
+    color: #dc3545;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .venta-info-grid,
+    .consignacion-resumen,
+    .movimiento-info {
+        grid-template-columns: 1fr;
+    }
+
+    .movimiento-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .pagos-table {
+        font-size: 0.85rem;
+    }
+
+    .pagos-table th,
+    .pagos-table td {
+        padding: 8px;
+    }
+}

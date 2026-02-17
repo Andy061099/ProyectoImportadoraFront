@@ -1,0 +1,358 @@
+/* src/venta/components/VentaDetallesModal.css */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content-large {
+    background: white;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 1200px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.modal-header h3 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.5rem;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #6c757d;
+    padding: 5px 10px;
+    transition: color 0.2s;
+}
+
+.modal-close:hover {
+    color: #dc3545;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.info-section {
+    margin-bottom: 30px;
+}
+
+.info-section h4 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-item label {
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.9rem;
+}
+
+.info-item span {
+    font-size: 1rem;
+    color: #212529;
+}
+
+.resumen-financiero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.resumen-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resumen-item label {
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.resumen-item .monto {
+    color: white;
+    font-size: 2rem;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.resumen-item .monto.pagado {
+    color: #c3ffb4;
+}
+
+.resumen-item .monto.pendiente {
+    color: #fff9e6;
+}
+
+.productos-section h4 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.detalle-producto-card {
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.detalle-header h5 {
+    margin: 0 0 15px 0;
+    color: #495057;
+    font-size: 1.1rem;
+}
+
+.detalle-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.detalle-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.detalle-info-item label {
+    font-weight: 600;
+    color: #6c757d;
+    font-size: 0.85rem;
+}
+
+.detalle-info-item span {
+    font-size: 1rem;
+    color: #212529;
+    font-weight: 500;
+}
+
+.detalle-info-item.total-detalle {
+    background: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    border-left: 4px solid #007bff;
+}
+
+.detalle-info-item.total-detalle label {
+    color: #007bff;
+}
+
+.detalle-info-item.total-detalle span {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #007bff;
+}
+
+.pagos-detalle {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.pagos-detalle h6 {
+    margin: 0 0 15px 0;
+    color: #495057;
+    font-size: 1rem;
+}
+
+.pagos-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pagos-table th {
+    background: #f8f9fa;
+    padding: 10px;
+    text-align: left;
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.9rem;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.pagos-table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.monto-usd {
+    font-weight: 600;
+    color: #28a745;
+}
+
+.badge-tipo-pago {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.badge-tipo-pago.transferencia {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.badge-tipo-pago.efectivo {
+    background: #d4edda;
+    color: #155724;
+}
+
+.no-detalles {
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    padding: 20px;
+}
+
+.modal-footer {
+    padding: 20px 30px;
+    border-top: 2px solid #e9ecef;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-secondary {
+    padding: 10px 20px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s;
+}
+
+.btn-secondary:hover {
+    background: #5a6268;
+}
+
+/* Badges reutilizados */
+.badge-tipo-venta,
+.badge-estado,
+.moneda-badge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.badge-tipo-venta.minorista {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.badge-tipo-venta.mayorista {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.badge-estado.pagada {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-estado.abierta {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.moneda-badge {
+    background: #e7f1ff;
+    color: #004085;
+}
+
+@media (max-width: 768px) {
+    .modal-content-large {
+        width: 95%;
+        max-height: 95vh;
+    }
+
+    .info-grid,
+    .detalle-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resumen-financiero {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ✅ NUEVOS ESTILOS PARA BADGES DE TIPO DE VENTA DETALLE */
+.badge-tipo-venta-detalle {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.badge-tipo-venta-detalle.unidad {
+    background: #e3f2fd;
+    color: #1565c0;
+    border: 1px solid #90caf9;
+}
+
+.badge-tipo-venta-detalle.bulto {
+    background: #fff3e0;
+    color: #e65100;
+    border: 1px solid #ffb74d;
+}
+
+.badge-info-bulto {
+    display: inline-block;
+    padding: 4px 12px;
+    background: #f0f0f0;
+    border: 1px solid #d0d0d0;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #666;
+}

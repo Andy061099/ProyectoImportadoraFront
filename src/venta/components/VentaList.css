@@ -1,0 +1,254 @@
+/* Agregar estos estilos al archivo VentaList.css existente */
+
+/* ========== CONTENEDOR PRINCIPAL ========== */
+.venta-list-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ========== PANEL DE FILTROS ========== */
+.filtros-panel {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.filtros-titulo {
+    margin: 0 0 15px 0;
+    font-size: 1.1rem;
+    color: #495057;
+    font-weight: 600;
+}
+
+.filtros-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.filtro-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.filtro-item label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #495057;
+}
+
+.filtro-input,
+.filtro-select {
+    padding: 8px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    background: white;
+    transition: border-color 0.2s;
+}
+
+.filtro-input:focus,
+.filtro-select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.filtro-acciones {
+    display: flex;
+    align-items: flex-end;
+}
+
+.btn-limpiar-filtros {
+    padding: 8px 16px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background 0.2s;
+    width: 100%;
+}
+
+.btn-limpiar-filtros:hover {
+    background: #c82333;
+}
+
+.filtros-info {
+    padding: 10px 15px;
+    background: white;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: #6c757d;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* ========== TABLA ========== */
+.table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.empty-message {
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    padding: 30px !important;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .filtros-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filtro-acciones {
+        align-items: stretch;
+    }
+}
+
+/* Mantener los estilos existentes de la tabla */
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.inventory-table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.inventory-table th {
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.inventory-table tbody tr {
+    border-bottom: 1px solid #e9ecef;
+    transition: background-color 0.2s;
+}
+
+.inventory-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.inventory-table td {
+    padding: 12px;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.fecha-text {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.cliente-nombre,
+.usuario-nombre {
+    font-weight: 500;
+}
+
+.badge-tipo-venta {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.badge-tipo-venta.minorista {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.badge-tipo-venta.mayorista {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.badge-estado {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.badge-estado.pagada {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-estado.abierta {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.precio-cell {
+    font-weight: 600;
+    font-family: 'Courier New', monospace;
+    color: #28a745;
+}
+
+.moneda-badge {
+    font-weight: 600;
+    color: #6c757d;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.btn-action {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s;
+}
+
+.btn-detalles {
+    background: #007bff;
+    color: white;
+}
+
+.btn-detalles:hover {
+    background: #0056b3;
+}
+
+.btn-consignacion {
+    background: #28a745;
+    color: white;
+}
+
+.btn-consignacion:hover {
+    background: #218838;
+}
+
+.loading-state,
+.error-state,
+.empty-state {
+    padding: 40px;
+    text-align: center;
+}
+
+.error-text {
+    color: #dc3545;
+}

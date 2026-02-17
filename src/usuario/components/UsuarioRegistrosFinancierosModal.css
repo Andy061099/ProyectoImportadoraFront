@@ -1,0 +1,303 @@
+/* UsuarioRegistrosFinancierosModal.css */
+
+.modal-large {
+    max-width: 1200px;
+    width: 95%;
+}
+
+.modal-subtitle {
+    margin: 4px 0 0 0;
+    font-size: 14px;
+    font-weight: 400;
+    color: #6b7280;
+}
+
+.modal-body {
+    padding: 0;
+}
+
+/* Filtros en modal */
+.filtros-container-modal {
+    padding: 20px 24px;
+    background-color: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.filtros-row-modal {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    align-items: end;
+}
+
+.filtro-group-modal {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.filtro-label-modal {
+    font-size: 13px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.filtro-input-modal {
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #111827;
+    transition: all 0.2s;
+    background-color: white;
+}
+
+.filtro-input-modal:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.btn-limpiar-modal {
+    padding: 8px 16px;
+    background-color: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-limpiar-modal:hover {
+    background-color: #4b5563;
+}
+
+/* Resumen */
+.resumen-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    padding: 20px 24px;
+    background-color: white;
+}
+
+.resumen-card {
+    padding: 16px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resumen-card.ingreso {
+    background-color: #dcfce7;
+    border: 1px solid #86efac;
+}
+
+.resumen-card.gasto {
+    background-color: #fee2e2;
+    border: 1px solid #fca5a5;
+}
+
+.resumen-card.balance {
+    background-color: #dbeafe;
+    border: 1px solid #93c5fd;
+}
+
+.resumen-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.resumen-valor {
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+}
+
+.resumen-card.ingreso .resumen-valor {
+    color: #166534;
+}
+
+.resumen-card.gasto .resumen-valor {
+    color: #991b1b;
+}
+
+.resumen-card.balance .resumen-valor {
+    color: #1e40af;
+}
+
+/* Estados */
+.loading-state,
+.error-state,
+.empty-state {
+    padding: 60px 20px;
+    text-align: center;
+    color: #6b7280;
+}
+
+.error-text {
+    color: #ef4444;
+    font-weight: 500;
+}
+
+/* Tabla en modal */
+.table-container-modal {
+    padding: 0 24px 24px 24px;
+    overflow-x: auto;
+}
+
+.registros-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.registros-table thead {
+    background-color: #f9fafb;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.registros-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.registros-table th.text-right {
+    text-align: right;
+}
+
+.registros-table tbody tr {
+    border-bottom: 1px solid #f3f4f6;
+    transition: background-color 0.2s;
+}
+
+.registros-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.registros-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.registros-table td {
+    padding: 14px 16px;
+    font-size: 14px;
+    color: #1f2937;
+}
+
+.registros-table td.text-right {
+    text-align: right;
+}
+
+/* Elementos de la tabla */
+.fecha-text {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.badge-tipo {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-tipo.ingreso {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.badge-tipo.gasto {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.referencia-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.referencia-info strong {
+    color: #1f2937;
+    font-size: 14px;
+}
+
+.referencia-id {
+    font-size: 11px;
+    color: #6b7280;
+    font-family: 'Courier New', monospace;
+}
+
+.almacen-nombre {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.precio-cell {
+    font-weight: 500;
+    font-family: 'Courier New', monospace;
+}
+
+.moneda-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    background-color: #e0e7ff;
+    color: #3730a3;
+    border: 1px solid #c7d2fe;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.observaciones-text {
+    font-size: 13px;
+    color: #6b7280;
+    font-style: italic;
+    max-width: 200px;
+    display: inline-block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .modal-large {
+        width: 98%;
+        max-height: 95vh;
+    }
+
+    .filtros-row-modal {
+        grid-template-columns: 1fr;
+    }
+
+    .resumen-container {
+        grid-template-columns: 1fr;
+    }
+
+    .table-container-modal {
+        padding: 0 16px 16px 16px;
+    }
+
+    .registros-table {
+        min-width: 800px;
+    }
+
+    .registros-table th,
+    .registros-table td {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,220 @@
+/* UsuarioList.css */
+
+.loading-state,
+.error-state,
+.empty-state {
+    padding: 40px 20px;
+    text-align: center;
+    color: #6b7280;
+}
+
+.error-text {
+    color: #ef4444;
+    font-weight: 500;
+}
+
+.table-container {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.usuarios-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.usuarios-table thead {
+    background-color: #f9fafb;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.usuarios-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.usuarios-table th.text-center {
+    text-align: center;
+}
+
+.usuarios-table tbody tr {
+    border-bottom: 1px solid #f3f4f6;
+    transition: background-color 0.2s;
+}
+
+.usuarios-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.usuarios-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.usuarios-table td {
+    padding: 16px;
+    font-size: 14px;
+    color: #1f2937;
+}
+
+/* Elementos de la tabla */
+.usuario-nombre {
+    font-weight: 500;
+    color: #1f2937;
+}
+
+.usuario-email {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.badge-rol {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-rol.admin {
+    background-color: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
+}
+
+.badge-rol.contable {
+    background-color: #dbeafe;
+    color: #1e40af;
+    border: 1px solid #bfdbfe;
+}
+
+.badge-rol.usuario {
+    background-color: #e0e7ff;
+    color: #3730a3;
+    border: 1px solid #c7d2fe;
+}
+
+/* Contenedor de acciones */
+.acciones-container {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Botones de acción */
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background-color: transparent;
+}
+
+.action-btn:hover {
+    transform: translateY(-2px);
+}
+
+.action-btn:active {
+    transform: translateY(0);
+}
+
+/* Botón Ver Registros Financieros */
+.action-btn.view-btn {
+    color: #059669;
+    background-color: #d1fae5;
+}
+
+.action-btn.view-btn:hover {
+    background-color: #a7f3d0;
+    box-shadow: 0 2px 4px rgba(5, 150, 105, 0.2);
+}
+
+/* Botón Ver Ventas */
+.action-btn.sales-btn {
+    color: #7c3aed;
+    background-color: #ede9fe;
+}
+
+.action-btn.sales-btn:hover {
+    background-color: #ddd6fe;
+    box-shadow: 0 2px 4px rgba(124, 58, 237, 0.2);
+}
+
+/* Botón Ver Movimientos */
+.action-btn.move-btn {
+    color: #2563eb;
+    background-color: #dbeafe;
+}
+
+.action-btn.move-btn:hover {
+    background-color: #bfdbfe;
+    box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+}
+
+/* Botón Ver Mermas */
+.action-btn.merma-btn {
+    color: #dc2626;
+    background-color: #fee2e2;
+}
+
+.action-btn.merma-btn:hover {
+    background-color: #fecaca;
+    box-shadow: 0 2px 4px rgba(220, 38, 38, 0.2);
+}
+
+/* Botón Editar */
+.action-btn.edit-btn {
+    color: #ea580c;
+    background-color: #ffedd5;
+}
+
+.action-btn.edit-btn:hover {
+    background-color: #fed7aa;
+    box-shadow: 0 2px 4px rgba(234, 88, 12, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .table-container {
+        overflow-x: auto;
+    }
+
+    .usuarios-table {
+        min-width: 800px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .usuarios-table th,
+    .usuarios-table td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .acciones-container {
+        gap: 6px;
+    }
+
+    .action-btn {
+        width: 32px;
+        height: 32px;
+    }
+
+    .action-btn svg {
+        width: 16px;
+        height: 16px;
+    }
+}
